@@ -1,6 +1,6 @@
 {
   "name": "taro-typeit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A custom typeit component for Taro + React",
   "keywords": [
     "taro",
@@ -18,10 +18,10 @@
   "types": "dist/index.d.ts",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Aseisman/taro-minus-keyboard.git"
+    "url": "git+https://github.com/Aseisman/taro-typeit.git"
   },
   "bugs": {
-    "url": "https://github.com/Aseisman/taro-minus-keyboard/issues"
+    "url": "https://github.com/Aseisman/taro-typeit/issues"
   },
   "files": [
     "dist"
